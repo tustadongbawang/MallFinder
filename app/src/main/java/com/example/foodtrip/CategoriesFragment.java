@@ -23,7 +23,7 @@ public class CategoriesFragment extends Fragment {
         list.setOnItemClickListener((p, v, position, id) -> {
             switch (position) {
                 case 0: openMap("supermall near me"); break;
-                case 1: openMap("community near me"); break;
+                case 1: openMap("community mall near me"); break;
                 case 2: openMap("department store near me"); break;
                 case 3: openMap("outlet store near me"); break;
             }

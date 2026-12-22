@@ -35,7 +35,7 @@ public class MainActivity extends AppCompatActivity {
         NavigationView navView = findViewById(R.id.navView);
         navView.setNavigationItemSelectedListener(item -> {
             showFragment(TextFragment.newInstance(
-                    "About Us\n\nMall Finder helps you find malls.\n\nMembers:\n(add your names here)"));
+                    "About Us\n\nMall Finder helps you find malls.\n\nMembers:\nAbiang, Anthony Elijas\nBugasto, Irvine\nCruz, Kent Daryl\nSarmiento, Arquel Antonio\nZacarias, Marcus"));
             drawer.closeDrawers();
             return true;
         });
