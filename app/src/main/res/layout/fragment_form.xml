@@ -1,0 +1,11 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+    <EditText android:id="@+id/inputName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Name" android:inputType="textCapWords" />
+    <EditText android:id="@+id/inputTown" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Town" android:inputType="textCapWords" />
+    <EditText android:id="@+id/inputCategory" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Category (e.g. Supermall)" android:inputType="textCapWords" />
+    <EditText android:id="@+id/inputDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Description" android:inputType="textMultiLine" />
+    <EditText android:id="@+id/inputFee" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Parking fee" android:inputType="numberDecimal" />
+    <EditText android:id="@+id/inputImage" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Image URL (optional)" android:inputType="textUri" />
+    <Button android:id="@+id/saveButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save" />
+  </LinearLayout>
+</ScrollView>
