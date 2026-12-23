@@ -1,4 +1,3 @@
--- WARNING: running this again erases the table and reloads these rows
 DROP TABLE IF EXISTS spots;
 
 CREATE TABLE spots (
@@ -11,7 +10,6 @@ CREATE TABLE spots (
   image_url   TEXT NOT NULL DEFAULT ''
 );
 
--- SAMPLE ROWS: replace every one with a real food spot before submitting
 INSERT INTO spots (name, town, category, description, price, image_url) VALUES
 ('SM City Urdaneta Central', 'Urdaneta City', 'Supermall', 'Largest mall in Pangasinan featuring The SM Store, SM Supermarket, cinemas, Cyberzone, and frontline government services.', 30, 'https://upload.wikimedia.org/wikipedia/en/b/b6/SM_City_Urdaneta_%28McArthur_Highway%2C_Urdaneta%2C_Pangasinan%29%282018-11-27%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'),
 ('Robinsons Place Pangasinan', 'Calasiao', 'Supermall', 'Full-service regional mall with Robinsons Department Store, Supermarket, Movieworld cinemas, and Lingkod Pinoy Center.', 0, 'https://upload.wikimedia.org/wikipedia/en/e/e5/RobinsonsPlaceCalasiaojf959.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original'),
