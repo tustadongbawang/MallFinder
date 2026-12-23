@@ -8,11 +8,11 @@ An Android app (Java) for finding malls: browse them, see details and open them 
 
 | Member | Role |
 |---|---|
-| Sarmiento, Arquel | Backend: Cloudflare D1 and Worker API |
-| Abiang, Anthony | Navigation, theme and icon |
-| Bugasto, Irvine | Read: list, Detail screen, Categories |
-| Cruz, Kent Daryl | Create, Update, Delete |
-| Zacarias, Marcus | Data, README, testing |
+| Sarmiento, Arquel | Leader: plans the work, keeps the repo, sends the submission email |
+| Abiang, Anthony | Backend: D1 table, schema.sql and the Worker API; deploys |
+| Bugasto, Irvine | Navigation: MainActivity, fragments, bottom bar and app drawer |
+| Cruz, Kent Daryl | Data screens: RecyclerView, Detail activity and the Volley CRUD calls |
+| Zacarias, Marcus | Design and docs: layouts, icon and colors, README and the demo video |
 
 ## Live Worker API
 

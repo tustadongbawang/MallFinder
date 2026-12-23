@@ -75,7 +75,7 @@ export default {
         }
 
         await env.DB.prepare("DELETE FROM spots WHERE id = ?").bind(id).run();
-        return json({ message: "Spot deleted", id });
+        return json({ deleted, id });
       }
 
       return json({ error: "Route not found" }, 404);
